@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Leakage-free, persistence-referenced SPEI forecasting (code)"
+authors:
+  - family-names: Alisinanoğlu
+    given-names: Fatih
+    orcid: "https://orcid.org/0000-0002-4755-4292"
+  - family-names: Haznedar
+    given-names: Bülent
+    orcid: "https://orcid.org/0000-0003-0692-9921"
+  - family-names: Deger
+    given-names: İbrahim Halil
+    orcid: "https://orcid.org/0000-0001-6360-3923"
+  - family-names: Esit
+    given-names: Musa
+    orcid: "https://orcid.org/0000-0003-4509-7283"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Leakage-Free, Persistence-Referenced SPEI Forecasting at Seven Stations in Türkiye: Comparing TimeXer, ANFIS and Deep Learning Baselines"
+  authors:
+    - family-names: Alisinanoğlu
+      given-names: Fatih
+    - family-names: Haznedar
+      given-names: Bülent
+    - family-names: Deger
+      given-names: İbrahim Halil
+    - family-names: Esit
+      given-names: Musa
+  journal: "Water"
+  year: 2026
+  notes: "Under review; volume, pages and DOI will be added on publication."

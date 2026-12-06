@@ -1,0 +1,22 @@
+A,B,better_raw,worse_raw,better_holm,worse_holm,better_bh,worse_bh
+ANFIS-BP,Persistence,13,10,2,1,5,5
+ANFIS-GA,Persistence,14,5,2,1,8,3
+ANFIS-GA-MV,Clim-Acc,11,28,2,7,8,22
+ANFIS-GA-MV,Persistence,22,4,6,1,17,2
+ANFIS-HB,Persistence,10,10,2,1,6,5
+ANFIS-HB-MV,Persistence,19,4,4,1,14,3
+ANFIS-PSO,Persistence,15,6,2,1,7,4
+ANFIS-SA,Persistence,13,7,2,2,7,4
+Clim-Acc,Persistence,34,3,12,0,23,3
+Multi-model mean,Clim-Acc,13,23,6,5,12,16
+Multi-model mean,Persistence,25,2,9,0,22,1
+LSTM,Persistence,16,2,5,1,8,1
+LSTM-MV,Persistence,27,3,7,0,22,2
+PatchTST,Persistence,23,0,9,0,13,0
+Ridge,Clim-Acc,15,22,5,10,15,22
+Ridge,Persistence,21,2,6,0,15,1
+TimeXer,Clim-Acc,14,13,6,2,11,7
+TimeXer,Persistence,46,0,12,0,43,0
+TimeXer,iTransformer,13,3,0,0,7,1
+iTransformer,Clim-Acc,9,15,4,2,7,6
+iTransformer,Persistence,42,0,12,0,37,0

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+# MGM station data must not be committed
+data/*.csv
+!data/stations.csv
+data_synthetic/
+# run outputs
+src*/results*/
+src*/results_workbook.xlsx
+src_hot/
+src_pe3/
+src_gev/
+src_noclip/
+figures/*.png
+!figures/fig01_study_area.png
